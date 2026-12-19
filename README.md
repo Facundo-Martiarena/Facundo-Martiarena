@@ -1,6 +1,6 @@
 # Hola, soy Facundo 👋
 
-Desarrollador de software. Actualmente cursando el **Máster MDIT en la Universidad de Deusto**, donde trabajo en prototipos que cruzan software, IA y salud.
+Ingeniero de software. Actualmente cursando el **Máster MDIT en la Universidad de Deusto**, donde trabajo en prototipos que cruzan software, IA y salud.
 
 Me interesa construir **harnesses y agentes de IA** con la lógica en código determinista y el LLM como interfaz intercambiable, además de prototipos web rápidos para validar ideas.
 
